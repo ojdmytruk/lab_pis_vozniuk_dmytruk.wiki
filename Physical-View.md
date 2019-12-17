@@ -1,0 +1,1 @@
+![](https://github.com/ojdmytruk/lab_pis_vozniuk_dmytruk/blob/master/%D0%90%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D1%8F%202019-12-17%20123746.png)
